@@ -13,8 +13,8 @@
 - 이슈 & PR template, 커밋 메시지 룰 정하기
 - milestones 작성: 회원 서비스, 공연 서비스, 예매 서비스
 - **역할 분담**
-> - BackEnd: 회원 by 화목, 공연 by 창권, 예매 by 용민
-> - FrontEnd: 메인 페이지/로그인 페이지 by 진리, 공연 페이지 by 혜형
+> - Back end: 회원 by 화목, 공연 by 창권, 예매 by 용민
+> - Front end: 메인 페이지/로그인 페이지 by 진리, 공연 페이지 by 혜형
 
 ### 추후 논의
 - CI/CD 적용 일시
