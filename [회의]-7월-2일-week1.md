@@ -30,6 +30,7 @@
 - 개발 툴 : vsCode
 - 커밋 컨벤션, 기술 스택 (FrontEnd READ.ME 참고)
 - src 폴더 구조
+### 
     .
     src                     # Source files
     ├── components                    # 화면만을 담당하는 컨포넌트들
@@ -38,7 +39,6 @@
     ├── pages                         # react-router-dom 따라 보여주는 페이지 컴포넌트들
     ├── types                         # 각종 타입과 인터페이스
     └── models                        # redux saga 혹은 useReducer + useContext에 대한 파일들
-
 
 ### To do (7/11 회의 전까지)
 - 마일스톤 완료
