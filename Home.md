@@ -2,3 +2,4 @@
 ## 회의내용
 
 [[회의] 7월 2일 week1](https://github.com/OIDC2020-watermelon/BackEnd/wiki/%5B%ED%9A%8C%EC%9D%98%5D-7%EC%9B%94-2%EC%9D%BC-week1)
+[공연 API 설명](https://github.com/OIDC2020-watermelon/BackEnd/wiki/%5B%EA%B3%B5%EC%97%B0%5D-%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B3%84-%EC%82%AC%EC%9A%A9-API)
