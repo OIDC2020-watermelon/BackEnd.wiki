@@ -4,13 +4,11 @@ product가 하나하나의 큰 공연 상품입니다. 큰 공연 상품 안에 
 
 ## PPT자료 페이지 기준입니다.
 ### p21
-- `/products/themes/HOT_ISSUE?pageSize=5`
-- `/products/themes/NEW?pageSize=5`
-- `/products/themes/COMMING_SOON?pageSize=5`
+- `/products/themes/HOT_ISSUE?size=5`
+- `/products/themes/NEW?size=5`
+- `/products/themes/COMMING_SOON?size=5`
 - `/promotions/`
-
-> swagger상에 여러가지 페이지네이션 parameter들이 있는데 이 중 pageSize와 pageNumber만 쓰면 됩니다.(~패키지를 가져다쓰다보니...~)     
-themeType(테마종류) : HOT_ISSUE, NEW, COMMING_SOON  
+>themeType(테마종류) : HOT_ISSUE, NEW, COMMING_SOON  
 rRated(영화관람등급): INFANT(6),CHILD(12),TEEN(15),ADULT(19)  
 
 ### p22
@@ -18,10 +16,10 @@ rRated(영화관람등급): INFANT(6),CHILD(12),TEEN(15),ADULT(19)
 > category: CONCERT, PLAY, CLASSIC_DANCE, EXHIBITION_EVENT
 
 ### p25
-- `/artists/search?keyword=a&pageSize=5&pageNumber=0`
+- `/artists/search?keyword=a&size=5&page=0`
 
 ### p26
-- `/places/search?keyword=a&pageSize=5&pageNumber=0`
+- `/places/search?keyword=a&size=5&page=0`
 
 ### p27
 - `/products/`
