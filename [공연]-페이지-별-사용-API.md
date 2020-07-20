@@ -25,10 +25,6 @@ rRated(영화관람등급): INFANT(6),CHILD(12),TEEN(15),ADULT(19)
 - `/products/`
 > 전체 상품 다 가져옴
 
-### p28~p31
-- `/products/1`
-> 댓글과 공연장 정보 등을 한번에 다 가져옵니다.
-
 
 ### p33
 - `/artists/1`
