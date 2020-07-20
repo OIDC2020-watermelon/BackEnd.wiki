@@ -9,9 +9,9 @@ product가 하나하나의 큰 공연 상품입니다. 큰 공연 상품 안에 
 - `/products/themes/COMMING_SOON?pageSize=5`
 - `/promotions/`
 
-> swagger상에 여러가지 페이지네이션 parameter들이 있는데 이 중 pageSize와 pageNumber만 쓰면 됩니다.(패키지를 가져다쓰다보니...)     
+> swagger상에 여러가지 페이지네이션 parameter들이 있는데 이 중 pageSize와 pageNumber만 쓰면 됩니다.(~패키지를 가져다쓰다보니...~)     
 themeType(테마종류) : HOT_ISSUE, NEW, COMMING_SOON  
-rRated(영화관람등급):ALL,CHILD,TEEN,ADULT  
+rRated(영화관람등급): INFANT(6),CHILD(12),TEEN(15),ADULT(19)  
 
 ### p22
 - `/products/search?category=CONCERT&keyword=a&pageSize=10&pageNumber=0`
