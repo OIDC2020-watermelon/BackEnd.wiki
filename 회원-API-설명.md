@@ -1,10 +1,10 @@
 [API 문서 보기](http://27.96.135.244:8081/swagger-ui.html)
 
-### /auth/signin
+> ### /auth/signin
 관리자 로그인입니다. 로그인 후 jwt 토큰을 발행합니다.
 
 ### /auth/signin/{provider}
- 소셜(네이버) 로그인입니다. 로그인 후 jwt 토큰을 발행합니다.
+ > 소셜(네이버) 로그인입니다. 로그인 후 jwt 토큰을 발행합니다.
 
 ### /auth/user       
 jwt토큰을 헤더 값으로 받으면 인증 후 회원 정보를 가져옵니다.       
