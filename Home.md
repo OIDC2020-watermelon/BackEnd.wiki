@@ -4,6 +4,7 @@
 [[회의] 7월 2일 week1](https://github.com/OIDC2020-watermelon/BackEnd/wiki/%5B%ED%9A%8C%EC%9D%98%5D-7%EC%9B%94-2%EC%9D%BC-week1)    
 [[회의] 7월 30일 week5](https://github.com/OIDC2020-watermelon/BackEnd/wiki/%5B%ED%9A%8C%EC%9D%98%5D-7%EC%9B%94-30%EC%9D%BC-week5)     
 [[회의] 8월 3일 week6](https://github.com/OIDC2020-watermelon/BackEnd/wiki/%5B%ED%9A%8C%EC%9D%98%5D-8%EC%9B%94-3%EC%9D%BC-week6)    
+[[회의] 8월 10일](https://github.com/OIDC2020-watermelon/BackEnd/wiki/%5B%ED%9A%8C%EC%9D%98%5D-8%EC%9B%94-10%EC%9D%BC-week7)
 
 ## API설명
 
