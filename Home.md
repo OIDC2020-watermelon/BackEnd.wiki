@@ -7,5 +7,5 @@
 
 ## API설명
 
-[[공연 API 설명](https://github.com/OIDC2020-watermelon/BackEnd/wiki/%5B%EA%B3%B5%EC%97%B0%5D-%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B3%84-%EC%82%AC%EC%9A%A9-API)
-[[예매 API 설명](https://github.com/OIDC2020-watermelon/BackEnd/wiki/%5B%EC%98%88%EB%A7%A4%5D-%EC%98%88%EB%A7%A4-API-%EC%84%A4%EB%AA%85)
+[공연 API 설명](https://github.com/OIDC2020-watermelon/BackEnd/wiki/%5B%EA%B3%B5%EC%97%B0%5D-%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B3%84-%EC%82%AC%EC%9A%A9-API)
+[예매 API 설명](https://github.com/OIDC2020-watermelon/BackEnd/wiki/%5B%EC%98%88%EB%A7%A4%5D-%EC%98%88%EB%A7%A4-API-%EC%84%A4%EB%AA%85)
